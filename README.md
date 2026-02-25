@@ -1,0 +1,2 @@
+# aula_web2_livraria_joaotanganelli
+desenvolvimento para aprendizado
